@@ -17,4 +17,17 @@ class MotorBikeTest {
         ducati.setSpeed(50);
         assertEquals(50, ducati.getSpeed());
     }
+
+    @Test 
+    void hondaMotorBike_startsAtZeroSpeed() {
+        MotorBike honda = new MotorBike("Honda");
+        assertEquals(0, honda.getSpeed());
+    }
+
+    @Test 
+    void hondaSetSpeed_UpdatesSpeed() {
+        MotorBike honda = new MotorBike("Honda");
+        honda.setSpeed(75);
+        assertEquals(75, honda.getSpeed());
+    }
 }
