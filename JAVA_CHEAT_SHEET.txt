@@ -395,6 +395,48 @@ returning 2 values from a function:  return total, count
                       or an unchangeable list: List.of("a", "b")
 
 ====================================
+14. ORDER OF A JAVA CLASS FILE
+====================================
+Top to bottom:
+  1. package        = which folder/package this file lives in
+  2. imports        = classes from other packages (right after package)
+  3. class          = the class declaration
+  4. fields         = the data the object holds (private)
+  5. constructor    = how an object is built
+  6. methods        = what the object can do
+  7. getters/setters = read and change the private fields
+
+Memory trick: "Pretty Impressive Classes Fully Command Methods Gracefully"
+  Package, Imports, Class, Fields, Constructor, Methods, Getters/setters
+
+package com.example.javaspring;           // 1. package
+
+import java.util.List;                    // 2. imports
+
+public class Task {                       // 3. class
+
+    private Long id;                      // 4. fields
+    private String description;
+
+    public Task(String description) {     // 5. constructor
+        this.description = description;
+    }
+
+    public boolean isLong() {             // 6. methods
+        return description.length() > 20;
+    }
+
+    public Long getId() { return id; }    // 7. getters and setters
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+}
+
+- Getters and setters are methods, so some teams put them right after the
+  constructor. Either is fine. Keep every file in your project the same.
+- toString / equals / hashCode usually go at the very bottom.
+- Lombok: @Getter @Setter above the class writes the getters/setters for you.
+
+====================================
 VS CODE DEBUGGING
 ====================================
 - Click left of a line number = red dot breakpoint.
