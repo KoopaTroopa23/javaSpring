@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class Methods {
+
+    //  FOCUS:  methods with parameters and return values
     public static void main(String[] args) {
         System.out.println("-- sayHelloWorldTwice --");     // adding this println for clarity as to which method is printing. 
         sayHelloWorldTwice();

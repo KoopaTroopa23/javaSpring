@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class LogicalOperators {
+
+    //  FOCUS:  && and || inside if conditions
     public static void main(String[] args) {
     /* 
     && (AND) — true only if both sides are true

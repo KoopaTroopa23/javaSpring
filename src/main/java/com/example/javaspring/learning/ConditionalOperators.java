@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class ConditionalOperators {
+
+    //  FOCUS:  ==, !=, <, > inside if conditions (use .equals() for Strings)
     public static void main(String[] args) {
       
     // Condition operators   - always returns a boolean value

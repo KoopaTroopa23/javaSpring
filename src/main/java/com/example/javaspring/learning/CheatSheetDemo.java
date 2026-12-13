@@ -24,6 +24,8 @@ import java.util.stream.Collectors;
  */
 public class CheatSheetDemo {
 
+    //  FOCUS:  List, Map, String, if, for (the daily-use basics)
+
     public static void main(String[] args) {
         section1Oop();
         section2Collections();

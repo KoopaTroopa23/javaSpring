@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class ObjectOrientedProgramming {
+
+    //  FOCUS:  classes, interfaces, polymorphism
     // thinking in terms of objects
     // start thinking of multiple methods and procedures
     // different steps

@@ -2,6 +2,8 @@ package com.example.javaspring.learning;
 
 public class ForLoop {
 
+    //  FOCUS:  for-each over a List (used more than counting for loops)
+
 // Basic for loop   Numbers 1 to 10
     public static void main(String[] args) {
     for (int i = 1; i < 10; i++) {   // this states that i = 1; to go up 9; increase by 1
