@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class AssingmentOperator {
+
+    //  FOCUS:  =, +=, ++ (updating totals and counters)
     public static void main(String[] args) {
     int i = 15;
     int k = 20;

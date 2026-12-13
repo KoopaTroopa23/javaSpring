@@ -3,6 +3,8 @@ package com.example.javaspring.learning;
 import org.aspectj.weaver.loadtime.definition.Definition.DeclareAnnotation;
 
 public class Numbers {
+
+    //  FOCUS:  int, +, -, *, / and % (use BigDecimal for money)
     public static void main(String[] args) {
         System.out.println(5 + 2);  // addition                
         System.out.println(5 - 8); // subtraction             

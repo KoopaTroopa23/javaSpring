@@ -1,13 +1,15 @@
 package com.example.javaspring.learning;
 
 public class ConditionalifStatements {
+
+    //  FOCUS:  if / else (the most used statement)
     public static void main(String[] args) {
 
         // for (initialization; condition; update)
         // statement
 
         // basic examples
-        int i = 6;
+        int i = 5;
         if (i < 5) {
             System.out.println("int i is less than 5");
         }
@@ -35,11 +37,15 @@ public class ConditionalifStatements {
         }
 
         int k = 4;
-        if(k == 5) {
+        if (k == 4) {
             System.out.println("Number is equal to 4");
             System.out.println("Number is even");
         }
 
-
+        int m = 5;
+        if (m == 5) {
+            System.out.println("Number is 5");
+            System.out.println("Number is odd");
+        }
     }
 }

@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class Variables {
+
+    //  FOCUS:  int, String, boolean, double, long
     public static void main(String[] args) {
         int a = 10;     // declaration
         int i = 1;

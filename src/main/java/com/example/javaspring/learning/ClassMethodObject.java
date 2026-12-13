@@ -1,6 +1,8 @@
 package com.example.javaspring.learning;
 
 public class ClassMethodObject {
+
+    //  FOCUS:  classes, objects, interfaces (Spring is built on them)
     public static void main(String[] args) {
 
         System.out.println("Package — the cookbook section, like \"Desserts\".");
